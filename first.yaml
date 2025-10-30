@@ -1,0 +1,10 @@
+---
+
+- mhost1
+  gather_facts: no
+  vars:
+
+  tasks: 
+    - name: testing file for mango
+      debug:
+
